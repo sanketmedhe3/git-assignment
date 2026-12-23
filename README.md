@@ -26,3 +26,19 @@ Description: This project demonstrates the basic operations of Git, including re
 
 \- GitHub remote repository
 
+
+
+\## Technologies Used
+
+\- Git
+
+\- GitHub
+
+\- HTML
+
+
+
+\## Developer
+
+Your Name
+
