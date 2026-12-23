@@ -1,0 +1,6 @@
+Feature Branch Details
+
+This file is created inside feature-branch.
+
+Purpose:
+To demonstrate Git branching and merging.
